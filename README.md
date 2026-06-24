@@ -46,7 +46,6 @@ Predicting whether an individual's annual income exceeds $50,000 using demograph
    ```bash
    jupyter notebook Adult_Income_Classification.ipynb
    ```
-   Or open it directly in [Google Colab](https://colab.research.google.com/).
 
 ## Files
 
